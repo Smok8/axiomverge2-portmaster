@@ -1,0 +1,40 @@
+{
+    "attr": {
+        "arch": [
+            "aarch64"
+        ],
+        "desc": "Metroidvania de Thomas Happ (2021), secuela de Axiom Verge. v1.8 BYOF Mono aarch64 como AV1: necesitas tu copia de Steam, depot Linux 946032, en ports/axiomverge2/gamedata/. Espanol latino del juego, mando completo. Probado en RG40XX H/Knulli: gameplay estable, musica OK, salida limpia; carga negra larga al entrar y algunos efectos FMOD que no cargan (no fatales). Menu acepta con la A marcada (conf/no-swap-buttons revierte). Optimizacion opt-in en conf/: perf, gc-large, profile. ROCKNIX sin probar.",
+        "exp": false,
+        "genres": [
+            "action",
+            "adventure",
+            "platformer"
+        ],
+        "image": {
+            "covers": [
+                "cover.png"
+            ],
+            "screenshot": "screenshot.png",
+            "thumbnail": null,
+            "video": null
+        },
+        "inst": "Baja el depot Linux (download_depot 946030 946032) y copia TODO su contenido suelto en ports/axiomverge2/gamedata/ (AxiomVerge2.exe + Content/). Requiere runtime Mono de PortMaster (se descarga solo con red).",
+        "inst_md": null,
+        "porter": [
+            "Smok"
+        ],
+        "reqs": [],
+        "rtr": false,
+        "runtime": [
+            "mono-6.12.0.122-aarch64.squashfs"
+        ],
+        "title": "Axiom Verge 2"
+    },
+    "items": [
+        "AxiomVerge2.sh",
+        "axiomverge2"
+    ],
+    "items_opt": null,
+    "name": "axiomverge2-v1.8.zip",
+    "version": 4
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./AxiomVerge2.sh</path>
+    <name>Axiom Verge 2</name>
+    <desc>Metroidvania de Thomas Happ (2021): explora un mundo alienigena como Indra, con hackeo de enemigos y doble mundo. v1.8 BYOF Mono aarch64, necesitas tu copia de Steam (depot Linux 946032) en ports/axiomverge2/gamedata/. Espanol latino del juego, mando completo. Probado en RG40XX H/Knulli: gameplay estable y musica; carga negra larga al entrar, algunos efectos FMOD no cargan. ROCKNIX sin probar.</desc>
+    <releasedate>20210811T000000</releasedate>
+    <developer>Thomas Happ Games</developer>
+    <publisher>Thomas Happ Games</publisher>
+    <genre>Platformer</genre>
+    <players>1</players>
+    <image>./axiomverge2/cover.png</image>
+  </game>
+</gameList>
